@@ -40,7 +40,11 @@ LANGUAGE
 LANGUAGE 		 
          ~Simplified Chinese(by Lzw104522773)~
          ~schinese~
-         ~Wings/tra/schinese/WingsSetup.tra~		 
+         ~Wings/tra/schinese/WingsSetup.tra~
+LANGUAGE 
+         ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~
+         ~polish~
+         ~Wings/tra/polish/WingsSetup.tra~
 // Component setup
 BEGIN ~Wings for BG2:EE~
 
