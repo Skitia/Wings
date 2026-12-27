@@ -1,0 +1,330 @@
+@1000 = ~Wings mod do BG II EE i EET~
+@1001 = ~Wings: Przywrócenie brakujących banterów~
+@1002 = ~Wings: Usunięcie konfliktu z Hexxat~
+@0    = ~Skrzydła~
+@1    = ~Para skrzydeł.~
+@2    = ~Młot ironii~
+@3    = ~Niegdyś pewnie dzierżony w walce przeciwko golemowi. Niestety, golem ani drgnął przy uderzeniu. Zamiast tego wibracje przeniosły się na ramię dzierżącego, druzgocząc każdą kostkę w jego ciele.~
+@4    = ~Laska farsy~
+@5    = ~Służy do okładania wszystkiego wokół.~
+@6    = ~Glewia parodii~
+@7    = ~Jest naprawdę stara, długa i przypomina topór z wielkim drzewcem i zaostrzonym czubkiem.~
+@8    = ~Hełm hiperboli~
+@9    = ~Po prostu najwspanialszy hełm, jaki kiedykolwiek stworzyły śmiertelne istoty! Jest tak nieprawdopodobnie niesamowity, fantastyczny i niewyobrażalnie cudowny, że zwykłe słowa nie są w stanie oddać choćby ułamka genialnej wspaniałości tego przedmiotu!~
+@10   = ~Anegdotyczna zbroja~
+@11   = ~Więc idę sobie spokojnie do domu, gdy nagle wyskakują ci Złodzieje Cienia i mnie zabijają! „No cóż” – pomyślałem, gdy moja esencja życiowa spływała do rynsztoka – „to nie było zbyt miłe”. Wtedy właśnie wpadłem na pomysł, by nosić taki pancerz jak ten, ale oczywiście było już za późno.~
+@12   = ~Tarcza sarkazmu~
+@13   = ~Taa, jasne. Przecież wolisz, żeby strzały przelatywały przez ciebie na wylot, prawda?~
+@14   = ~Miecz satyry~
+@15   = ~Idealna broń, by sprowadzić na ziemię królów, szlachtę, polityków i każdego, kto mógłby uważać się za nietykalnego.~
+@16   = ~Serce Ammale~
+
+@17   = ~Ten klejnot zawiera duszę niewielkiego stworzenia przypominającego feniksa, którego Aerie nazwała Ammale (Żółty ptak). Obecnie spoczywa on wewnątrz, czekając na przyzwanie.
+
+PARAMETRY:
+
+Punkty życia: 24
+Klasa Pancerza: 6
+Odporność na magię: 10%
+
+Walka:
+– Dwa ataki na rundę z TraK0 13, 1k2 obrażeń, +1k3 obrażeń od ognia
+
+Zdolności specjalne:
+– Odporność na obrażenia sieczne, kłute i pociski: 50%
+– Odporność na ogień: 100%
+– Raz dziennie potrafi rzucić Ognistą kulę i Ognistą tarczę (czerwoną); dwa razy dziennie Płomienie Agannazara i Ognistą strzałę
+– Regeneruje 1 PŻ na rundę
+– Niewrażliwość na wysysanie poziomów, uśpienie i petryfikację
+
+Waga: 1~
+@18   = ~Ten klejnot zawiera duszę niewielkiego stworzenia przypominającego feniksa, którego Aerie nazwała Ammale (Żółty ptak). Jeśli Ammale polegnie w boju, zawsze powraca do tego klejnotu, by odzyskać siły i narodzić się na nowo.
+
+Waga: 1~
+@19   = ~Tajemniczy klejnot~
+@20   = ~Tajemniczy klejnot, ciepły w dotyku i pulsujący dziwną energią.
+
+Waga: 1~
+@21   = ~Ten klejnot zawiera duszę niewielkiego stworzenia przypominającego feniksa, którego Aerie nazwała Ammale (Żółty ptak). Obecnie spoczywa on wewnątrz, czekając na przyzwanie.
+
+PARAMETRY:
+
+Punkty życia: 48
+Klasa Pancerza: 3
+Odporność na magię: 25%
+
+Walka:
+– Dwa ataki na rundę z TraK0 8, 1k2 obrażeń, +1k3 obrażeń od ognia
+
+Zdolności specjalne:
+– Odporność na obrażenia sieczne, kłute i pociski: 60%
+– Odporność na ogień: 100%
+– Raz dziennie potrafi rzucić Ognistą kulę i Ognistą tarczę (czerwoną), Aurę płonącej śmierci, Słoneczny ogień i Burzę ognia; dwa razy dziennie Płomienie Agannazara i Ognistą strzałę
+– Regeneruje 1 PŻ na rundę
+– Niewrażliwość na wysysanie poziomów, uśpienie i petryfikację
+
+Waga: 1~
+@22   = ~Stalowe pióra~
+@23   = ~Ta elfia kolczuga została wykonana na zamówienie pewnej pieśniarki klingi, która osobiście nadzorowała każdy etap jej powstawania. Sprawdzała każdy detal, by upewnić się, że zbroja spełnia jej niezwykle precyzyjne wymagania i wysokie standardy. Miała ją założyć do bitwy przeciwko nadciągającej hordzie orków, a gdy nadszedł czas, jej drobiazgowość została nagrodzona. Choć bitew nie wygrywają pojedynczy wojownicy, wiele orków padło od jej miecza, a lekkość pancerza i inne ulepszenia pozwoliły jej lepiej wspierać sojuszników na polu walki. Niektórzy powiadają, że długo po śmierci właścicielki cząstka jej duszy pozostała w tej zbroi, przekazując noszącemu ułamek jej własnych umiejętności i doświadczenia.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na magię: 10%
+– Przyspiesza rzucanie czarów o 4
+
+Klasa Pancerza: 2 (0 przeciw broniom siecznym, 4 przeciw broniom obuchowym)
+
+Wymagania:
+– Siła: 5
+
+Waga: 8~
+
+@24   = ~Raptair~	//male//
+@25   = ~Liliana~	//female //
+@26   = ~Filip~	//male//
+@27   = ~Kasia~	//female//
+@28   = ~Tira~	//female// 
+@29   = ~Joe~	//male//
+@30   = ~Biały Rycerz~	///male//
+@31   = ~Czarny Rycerz~	///male// 
+@32   = ~Zielony Rycerz~	///male//
+@33   = ~Różowy Rycerz~	///male//
+@34   = ~Ammale~	//familiar, female?//
+@35   = ~Feniks~	//familiar, male?//
+@36   = ~Artysta~	///male//
+//Version 1.0 Additions 
+@37   = ~Laravyl~	//female//
+
+@38 = ~Elficki łuk tuigański~
+@39 = ~Łuk ten stanowi połączenie tradycji łuczniczych ludu Tuigan oraz elfickich mistrzów rzemiosła. Jego powstanie wiąże się z ulubionym niewolnikiem Laravyl – tuigańskim wojownikiem, który przetrzymywany był jako niewolnik w gospodzie pod Miedzianym Diademem w Athkatli. W zamian za wolność kobieta wymusiła na nim wyjawienie sekretów konstrukcji jego broni. Nie wiadomo, czy dotrzymała słowa, ale ten potężny łuk jest w twoich rękach aż nadto prawdziwy.
+
+PARAMETRY:
+
+Specjalne:
+– Trzy strzały na rundę
+
+Obrażenia: +4
+TraK0: +4
+Typ obrażeń: pocisk
+Opóźnienie: 5
+Rodzaj biegłości: krótki łuk
+Typ broni: 2-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 2~
+@40 = ~Strzała Laravyl~
+@41 = ~Kolczuga Laravyl~
+@42 = ~Kolczuga Laravyl została wykonana na specjalne zamówienie w jednym konkretnym celu – do pojedynkowania się z innymi łucznikami, zwłaszcza tymi, którzy próbowali z dystansu pokrzyżować jej plany handlu niewolnikami. Zbroja ta bez wątpienia spełniła swoje zadanie, gdyż niewielu śmiałkom udało się odbić niewolników, za których była odpowiedzialna.
+
+PARAMETRY:
+
+Specjalne:
+– Odporność na pociski: +25%
+– Otwieranie zamków: -5%
+– Znajdowanie pułapek: -5%
+– Kradzież kieszonkowa: -20%
+– Ciche chodzenie: -10%
+– Nie blokuje rzucania czarów
+
+Klasa Pancerza: 0 (-2 przeciw broniom siecznym, 2 przeciw broniom obuchowym)
+
+Wymagania:
+– Siła: 5
+
+Waga: 8~
+@43 = ~Ninja-to Gladiatora~
+@44 = ~Ulubiony niewolnik lorda Praxisa znany był tylko jako Gladiator. Ten pochodzący z Kara-Tur wojownik nigdy nie przegrał walki i przez wiele lat był jego najcenniejszym czempionem. Gdy pewnego dnia pan wszedł na arenę, by złożyć mu gratulacje, gladiator uznał to za szansę i zwrócił ostrze przeciwko niemu. Ostatecznie jednak zgubiło go miłosierdzie – lord Praxis pokonał go, udając poddanie się, tylko po to, by zadać mu cios w plecy i zachować to ostrze jako trofeum.
+
+PARAMETRY:
+
+Specjalne:
+– Szansa na trafienie krytyczne: +5%
+
+Obrażenia: 1k8 +3
+TraK0: +3
+Typ obrażeń: sieczne
+Opóźnienie: 1
+Rodzaj biegłości: sejmitar/wakizashi/ninja-to
+Typ broni: 1-ręczna
+
+Wymagania:
+– Siła: 6
+
+Waga: 2~
+@45 = ~Lord Praxis~
+@46 = ~Trent~
+@47 = ~Berło paraliżu~
+@48 = ~Według plotek berło to jest dziełem maga Bigby'ego. Wykorzystuje ono osadzony w nim klejnot jako katalizator, by uderzyć potężnym słowem rozkazu w dowolny cel ogarnięty jego białym płomieniem – czy to sojusznika, czy wroga – unieruchamiając go na kilka rund. Jedynie najtwardsze jednostki mogą liczyć na odparcie mocy słowa, a użytkownik musi znać własną wewnętrzną siłę, jeśli odważy się stanąć na drodze płomienia. Raz użyte wymaga czasu na ponowne naładowanie.
+
+PARAMETRY:
+
+Zdolności ładunków:
+– Słowo mocy: ogłuszenie
+Specjalne: działa na cel oraz wszystkie pobliskie istoty
+Zasięg: 45 metrów
+
+Waga: 5~
+@49 = ~Srebrne berło~
+@50 = ~To srebrne berło lśni w blasku słońca i promienieje w ciemności. W jego rękojeści widać niewielki otwór, w którym można by osadzić klejnot.~
+@51 = ~Klejnot-katalizator~
+@52 = ~Ten klejnot lśni w blasku słońca i promienieje w ciemności. Jego kształt jest dość osobliwy – sprawia wrażenie elementu zaprojektowanego tak, aby stanowił część większej całości.~
+@53 = ~List~
+@54 = ~Arbenie,
+Wciąż odrzucasz moje oferty, przedkładam ci więc propozycję ostateczną: 15 000 sztuk złota za twoje berło. Rozumiem, że to rodzinna pamiątka, lecz jego właściwości są kluczowe dla mojej sprawy.
+Jeśli nadal będziesz zwlekał lub bił się z myślami, mogę posłać do ciebie Laravyl, by pomogła ci rozwiać wszelkie wątpliwości.
+Z niecierpliwością wyczekuję odpowiedzi.
+
+Lord Praxis~
+@55 = ~Rozkazy Laravyl~
+@56 = ~Schwytać Trenta i doprowadzić go do kryjówki łowców niewolników, gdzie stanie przed obliczem Lorda Praxisa.
+Reszta grupy ma czekać tutaj w zasadzce, aż pojawi się <CHARNAME> ze swymi towarzyszami. Nawet jeśli jakimś cudem zdołają was pokonać, i tak trafią w nasze ręce – przygna ich tu desperacka próba ocalenia Trenta, zanim Praxis odbierze mu życie.
+
+Laravyl~
+
+@57 = ~Kupiec Arben~
+@58 = ~Łowca niewolników~
+@59 = ~Porucznik łowców niewolników~
+@60 = ~Amnijski żołnierz~
+
+@61 = ~Pierścień mistycznego teurga~
+@62 = ~Mistyczni teurdzy słyną z nieustannego dążenia do zgłębiania wszelkiej wiedzy magicznej, bez względu na jej źródło. Ten pierścień stanowi ucieleśnienie ich filozofii, pozwalając na zapamiętanie większej liczby czarów maga i kapłana, by mogły zostać wykorzystane w stosownej chwili.
+
+PARAMETRY:
+
+Specjalne:
+– Pozwala zapamiętać po jednym dodatkowym czarze maga i kapłana z 4. oraz 5. poziomu
+
+Waga: 0~
+@63 = ~Soczewka portalu~
+@64 = ~Soczewka portalu służy do otwierania przejść pozwalających na podróżowanie po Sferze Materialnej. Nieliczni posiedli wiedzę niezbędną do ich wytwarzania, a korzystanie z nich bywa ryzykowne i może skutkować przeniesieniem w zupełnie nieprzewidziane miejsce.
+
+PARAMETRY:
+
+Waga: 0~
+@65 = ~Szczur~
+@66 = ~List od Laravyl~
+@67 = ~<CHARNAME>... Masz zbyt słabe tempo, by za mną nadążyć. Czyżby ta bezskrzydła niewolnica stała się twoją kulą u nogi? Graj tak dalej, a stracisz znacznie więcej niż marną błyskotkę.
+
+Laravyl~
+@68 = ~Ten klejnot wydaje się martwy – nie rzuca żadnego światła na otoczenie. Sprawia wrażenie pozbawionego magii, lecz jeśli to rzeczywiście poszukiwany klejnot katalizujący, z pewnością pełni jakąś rolę w działaniu berła.~
+@69 = ~Notatka Laravyl~
+@70 = ~Naprawdę wciąż nie możesz się nauczyć? ZAWSZE jestem o krok przed tobą. Ta gra przestaje mnie bawić – a przecież cię ostrzegałam. Wkrótce zapłacisz za to stratą kogoś, kto jest ci bardzo drogi.
+
+Laravyl~
+@71 = ~Klejnot kruszy się w twojej dłoni, ujawniając ukryty wewnątrz list.~
+@72 = ~Wsuwasz klejnot w otwór berła. Oba elementy stapiają się ze sobą idealnie, odtwarzając starożytny artefakt.~
+
+@73 = ~Tam są! Wyciąć ich w pień!~
+@74 = ~*używa berła*~
+
+@75 = ~Argin Olly~
+@76 = ~Ochroniarz Olly'ego~
+
+@10000 = ~Strącona z przestworzy~
+@10001 = ~Strącona z przestworzy
+
+Natknęliśmy się na łowców niewolników mordujących strażników Athkatli. Najwyraźniej ci nie dość gorliwie starali się zapobiec śmierci Lehtinana. Gdy tylko nas dostrzegli, ich przywódczyni – elfka imieniem Laravyl – wysłała na nas swoich ludzi, sama zaś wycofała się bez słowa. Jeśli dalej będziemy im wchodzić w drogę, zapewne jeszcze się spotkamy.~
+@10002 = ~Strącona z przestworzy
+
+Natknęliśmy się na łowców niewolników mordujących strażników Athkatli. To Laravyl, ich elfia przywódczyni, była odpowiedzialna za strącenie Aerie z nieba. Gdy tylko oprawczyni nas zauważyła, wysłała na nas swoich ludzi, a sama zniknęła. Jeśli nadal będziemy szkodzić ich interesom, to spotkanie z nią wydaje się tylko kwestią czasu.~
+@10003 = ~Strącona z przestworzy
+
+Tajemniczy mężczyzna poprosił nas, byśmy pomogli Hendakowi wyzwolić kompleks łowców niewolników w Dzielnicy Slumsów. W zamian obiecał wciągnąć nas głębiej w sprawę i pomóc w uderzeniu w samo serce niewolniczego procederu w Athkatli. Po wszystkim mamy spotkać się z nim w gospodzie Pod Krzywym Żurawiem.~
+@10004 = ~Strącona z przestworzy
+
+Mężczyzna imieniem Trent zlecił nam odzyskanie berła, które pozwala z łatwością zniewalać innych. Przedmiot znajduje się obecnie w rękach kupca Arbena na Promenadzie. Jeśli odpowiednio rozegramy rozmowę, być może zdołamy mu je odebrać. Po zakończeniu sprawy Trent będzie czekał w gospodzie Pod Krzywym Żurawiem.~
+@10005 = ~Strącona z przestworzy
+
+Trent nie żyje. Bez jego wsparcia raczej nie uda nam się zbliżyć do osób stojących na czele organizacji handlarzy niewolników.~
+@10006 = ~Strącona z przestworzy
+
+Arben nie zamierza z nami współpracować bez dowodu, że rzeczywiście działamy przeciw łowcom niewolników. Zażądał, byśmy zdobyli soczewkę portalu należącą do jednego z najwyżej postawionych ludzi Praxisa. Gdy ją zdobędziemy, mamy do niego wrócić.~
+@10007 = ~Strącona z przestworzy
+
+Udało nam się zdobyć soczewkę portalu, choć po Laravyl nie było ani śladu. Powinniśmy wrócić do Arbena z tym, co znaleźliśmy.~
+@10008 = ~Strącona z przestworzy
+
+Podszywając się pod Laravyl, udało nam się zastraszyć Arbena i zmusić go do oddania berła. Do wymiany dojdzie w Slumsach, po zachodniej stronie dzielnicy.~
+@10009 = ~Strącona z przestworzy
+
+Arben okazał się tchórzem i wciągnął do sprawy straż miejską. Jeśli chcemy zdobyć berło, będziemy musieli ich wszystkich zabić, a potem odebrać berło z trupa kupca i dostarczyć je Trentowi.~
+@10010 = ~Strącona z przestworzy
+
+Po otrzymaniu soczewki portalu, Arben polecił nam spotkać się z nim jak najszybciej na zachodnim krańcu Slumsów. Obiecał, że odda nam berło, nim na dobre opuści Athkatlę.~
+@10011 = ~Strącona z przestworzy
+
+Gdy dotarliśmy do Slumsów Arben już nie żył – to bez wątpienia robota Laravyl i jej ludzi. Nie mamy innego wyjścia, jak tylko wrócić do Trenta z tymi ponurymi wieściami.~
+@10012 = ~Strącona z przestworzy
+
+Laravyl znów zdaje się być o krok przed nami! Ledwie zdążyliśmy spotkać się z Arbenem, gdy został napadnięty i zabity. Laravyl zbiegła, zabierając ze sobą berło oraz soczewkę. Nie mamy wyboru – musimy wrócić do Trenta i przekazać mu wieści.~
+@10013 = ~Strącona z przestworzy
+
+Trent dostarczył nam więcej informacji o berle. Twierdzi, że do działania wymaga ono osadzenia klejnotu, który według niego spoczywa w jednym z grobowców w zachodniej części Dzielnicy Cmentarnej. Jeśli się nie pośpieszymy, ktoś może nas ubiec.~
+@10014 = ~Strącona z przestworzy
+
+Mamy prawdziwego pecha! Klejnot okazał się fałszywką, a Laravyl znów była szybsza. Nie pozostaje nam nic innego, jak wrócić do Trenta.~
+@10015 = ~Strącona z przestworzy
+
+Udało nam się zdobyć klejnot, nim wpadł w ręce łowców niewolników. Powinniśmy wrócić z nim do Trenta.~
+@10016 = ~Strącona z przestworzy
+
+Łowcy niewolników porwali Trenta! To tylko kwestia czasu, nim go zabiją... albo zrobią z nim coś znacznie gorszego. Musimy dowiedzieć się, dokąd go zabrano.~
+@10017 = ~Strącona z przestworzy
+
+Trent zniknął – został zabrany do przybytku niewolników, gdzie lord Praxis zamierza dokonać na nim egzekucji. To kolejna gra Laravyl, która chce nas zwabić prosto w ręce Praxisa, jednak każda zwłoka oznacza ryzyko, że Trent zapłaci za nią życiem.~
+@10018 = ~Strącona z przestworzy
+
+Trent wręcz promienieje z radości na wieść o śmierci lorda Praxisa. Choć obawia się zemsty Laravyl, zadaliśmy potężny cios strukturom łowców niewolników w Athkatli. Jego ostatnią prośbą było to, byśmy zabezpieczyli berło i dbali o jego bezpieczeństwo.~
+@10019 = ~Strącona z przestworzy
+
+Laravyl zdołała uciec, ale lord Praxis nie żyje, co jest potężnym ciosem w handlarzy niewolników w Athkatli. Szkoda, że Trent nie dożył tej chwili, ale przynajmniej jego śmierć nie poszła na marne.~
+@10020 = ~Strącona z przestworzy
+
+Trent wręcz promienieje z radości na wieść o śmierci lorda Praxisa. Choć obawia się zemsty Laravyl, zadaliśmy potężny cios łowcom niewolników w Athkatli. Przystał również na naszą prośbę i pozwolił, by berło zostało w naszych rękach.~
+@10021 = ~Strącona z przestworzy
+
+Trent wręcz promienieje z radości na wieść o śmierci lorda Praxisa. Choć obawia się zemsty Laravyl, zadaliśmy potężny cios łowcom niewolników w Athkatli. Zabrał berło i przysiągł, że dopilnuje, by nigdy nie wpadło w niepowołane ręce.~
+@10022 = ~Strącona z przestworzy
+
+Arben nie żyje. Zapewne nigdy nie dowiemy się tego, co stało się z berłem.~
+@10023 = ~Strącona z przestworzy
+
+Przekazaliśmy berło Trentowi. Teraz prosi nas on o odzyskanie klejnotu niezbędnego do działania artefaktu. Wierzy, że spoczywa on w jednym z grobowców w zachodniej części Dzielnicy Cmentarnej. Jeśli się nie pośpieszymy, ktoś może nas ubiec.~
+@10024 = ~Strącona z przestworzy
+
+Odzyskaliśmy klejnot, który idealnie dopasował się do berła. Możemy wykorzystać tę broń przeciwko Praxisowi. Powinniśmy natychmiast wracać do Trenta.~
+
+@20000 = ~Strącona z przestworzy~
+@20001 = ~Strącona z przestworzy
+
+W końcu po raz ostatni starliśmy się z elfią handlarką niewolników Laravyl, która niegdyś zestrzeliła Aerie. Pokonaliśmy ją i całą jej grupę, wymierzając sprawiedliwość w imieniu wszystkich, których skrzywdziła.~
+
+@30000 = ~Obietnica Raptaira~
+@30001 = ~Obietnica Raptaira
+
+Uratowaliśmy Raptaira z rąk łowców niewolników. Ku naszemu zdziwieniu, w przypływie wdzięczności zgodził się odszukać rodziców Aerie. Obiecał wrócić, gdy tylko zdobędzie jakieś wieści.~
+@30002 = ~Obietnica Raptaira
+
+Uratowaliśmy Raptaira z rąk łowców niewolników. Ledwie wykrzesał z siebie słowo podziękowania; znając go, nie należało oczekiwać niczego innego.~
+@30003 = ~Obietnica Raptaira
+
+Raptair w końcu nas odnalazł, ale nowiny, które przyniósł, na zawsze pozostaną tajemnicą. Laravyl zamordowała go, nim zdołał wypowiedzieć choćby słowo.~
+
+@40000 = ~Sprawy sercowe Boo~
+@40001 = ~Sprawy sercowe Boo
+
+Z jakiegoś szalonego powodu zgodziłem się poszukać w Amn drugiego chomika kosmicznego, rozpytując o niego wśród kupców. Przecież nikt nie handluje takimi stworzeniami... prawda?~ ~Sprawy sercowe Boo
+
+Z jakiegoś szalonego powodu zgodziłam się poszukać w Amn drugiego chomika kosmicznego, rozpytując o niego wśród kupców. Przecież nikt nie handluje takimi stworzeniami... prawda?~
+@40002 = ~Sprawy sercowe Boo
+
+Kilku kupców zasugerowało, byśmy porozmawiali z niejakim Arginem Ollym. Podobno ostatnio widziano go w okolicach Wzgórz Umar. Prawdopodobnie znajdziemy go w tamtejszej karczmie.~
+@40003 = ~Sprawy sercowe Boo
+
+Argin Olly twierdzi, że nie tylko posiada chomika, ale że jest to samica miniaturowego wielkiego kosmicznego chomika. Choć trudno mi w to uwierzyć, obiecał, że nazajutrz przyniesie ją w okolice domku łowczyni, by mogła poznać Boo.~
+@40004 = ~Sprawy sercowe Boo
+
+Okazało się, że byli to zwykli, podli przemytnicy, którzy planowali porwać Boo i wystawić go do walk chomików. Choć wybranka dla Boo nie istnieje, przynajmniej uratowaliśmy inne zwierzęta z rąk tego szalonego gnoma.~
