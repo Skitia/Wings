@@ -40,9 +40,14 @@ LANGUAGE
 LANGUAGE 		 
          ~Simplified Chinese(by Lzw104522773)~
          ~schinese~
-         ~Wings/tra/schinese/WingsSetup.tra~		 
+         ~Wings/tra/schinese/WingsSetup.tra~
+LANGUAGE 
+         ~Polish (by my_summertime, SoM Membress, part of CoB Clan)~
+         ~polish~
+         ~Wings/tra/polish/WingsSetup.tra~
+
 // Component setup
-BEGIN ~Wings for BG2:EE~
+BEGIN @1000 /* Wings for BG2:EE */
 
 //Spells
 ADD_SPELL "Wings/Spells/B2#SARFM.spl" 4 0 B2#AERIEFAM
@@ -583,14 +588,14 @@ COPY ~%MOD_FOLDER%/Creatures/X3WLar25.cre~ ~override~
   WRITE_ASCII 0x2cc ~X3WPR~ #8   // Dialogue   
 // Optional Stuff
 
-BEGIN ~Restore missing banters?~
+BEGIN @1001 /* Restore missing banters? */
 
 COMPILE EVALUATE_BUFFER ~Wings/Dialogue/B2#MissBant.d~
 
   EXTEND_BOTTOM ~YOSHIMO.bcs~ ~Wings/Scripts/B2#YOSHIMm.baf~
     EVALUATE_BUFFER
 
-BEGIN ~Remove conflict with Hexxat?~
+BEGIN @1002 /* Remove conflict with Hexxat? */
 
 COMPILE ~Wings/dialogue/B2#Hex.d~
 USING   ~Wings/tra/%s/B2#Hex.tra~

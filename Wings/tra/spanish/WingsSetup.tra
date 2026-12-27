@@ -1,70 +1,77 @@
+// components
+@1000 = ~Wings for BG2:EE~
+@1001 = ~Restore missing banters?~
+@1002 = ~Remove conflict with Hexxat?~
+
+// setup
+
 @0    = ~Alas~
 @1    = ~Un par de alas.~
-@2    = ~Martillo irÛnico~
-@3    = ~Una vez empuÒado con confianza en la batalla contra un golem. Por desgracia, el golem no se hizo aÒicos al ser golpeado. En su lugar, las vibraciones subieron por el brazo de su portador y destrozaron todos los huesos de su cuerpo.~
+@2    = ~Martillo ir√≥nico~
+@3    = ~Una vez empu√±ado con confianza en la batalla contra un golem. Por desgracia, el golem no se hizo a√±icos al ser golpeado. En su lugar, las vibraciones subieron por el brazo de su portador y destrozaron todos los huesos de su cuerpo.~
 @4    = ~Palo de bofetada~
 @5    = ~Abofeteas cosas con ella.~
 @6    = ~Asta de la parodia~
 @7    = ~Es muy viejo y largo y como un hacha con un gran mango y un poco puntiagudo.~
-@8    = ~Yelmo hiperbÛlico~
-@9    = ~Sencillamente, el timÛn m·s asombroso jam·s concebido por seres mortales. Realmente increÌble, fant·stico y tan inverosÌmilmente soberbio que las meras palabras no podrÌan ni siquiera empezar a hacer justicia a su pura y brillante maravilla~
-@10   = ~Armadura anecdÛtica~
-@11   = ~AsÌ que allÌ estaba yo, caminando hacia casa, cuando de repente esos Ladrones de Sombras saltan y me matan. Bueno", pensÈ mientras mi esencia vital se escurrÌa por las alcantarillas, "eso no ha estado muy bien". Fue entonces cuando se me ocurriÛ la idea de llevar una armadura como esta, pero por supuesto ya era demasiado tarde.~
+@8    = ~Yelmo hiperb√≥lico~
+@9    = ~Sencillamente, el tim√≥n m√°s asombroso jam√°s concebido por seres mortales. Realmente incre√≠ble, fant√°stico y tan inveros√≠milmente soberbio que las meras palabras no podr√≠an ni siquiera empezar a hacer justicia a su pura y brillante maravilla~
+@10   = ~Armadura anecd√≥tica~
+@11   = ~As√≠ que all√≠ estaba yo, caminando hacia casa, cuando de repente esos Ladrones de Sombras saltan y me matan. Bueno", pens√© mientras mi esencia vital se escurr√≠a por las alcantarillas, "eso no ha estado muy bien". Fue entonces cuando se me ocurri√≥ la idea de llevar una armadura como esta, pero por supuesto ya era demasiado tarde.~
 @12   = ~Escudo del sarcasmo~
 @13   = ~Nah. You'd rather let the arrows go through you, right?~
-@14   = ~Espada de la S·tira~
-@15   = ~El arma perfecta para derrocar a reyes, nobles, polÌticos y a cualquiera que se considere irreprochable.~
-@16   = ~CorazÛn de Ammale~
-@17   = ~Esta gema contiene el alma de la pequeÒa criatura parecida al fÈnix que Aerie ha bautizado como Ammale (P·jaro Amarillo). Actualmente descansa en su interior a la espera de ser invocado.
+@14   = ~Espada de la S√°tira~
+@15   = ~El arma perfecta para derrocar a reyes, nobles, pol√≠ticos y a cualquiera que se considere irreprochable.~
+@16   = ~Coraz√≥n de Ammale~
+@17   = ~Esta gema contiene el alma de la peque√±a criatura parecida al f√©nix que Aerie ha bautizado como Ammale (P√°jaro Amarillo). Actualmente descansa en su interior a la espera de ser invocado.
 
-ESTADÕSTICAS:
+ESTAD√çSTICAS:
 
 Puntos de golpe: 24
 Clase de Armadura 6
-Resistencia M·gica: 10%
+Resistencia M√°gica: 10%
 
-Combate: 2 ataques por asalto a 13 THAC0 para 1d2 de daÒo (+1d3 de daÒo de fuego).
+Combate: 2 ataques por asalto a 13 THAC0 para 1d2 de da√±o (+1d3 de da√±o de fuego).
 Habilidades especiales:
 100% de resistencia al fuego.
-50% de resistencia al daÒo cortante, perforante y de proyectiles.
-Puede lanzar Bola de Fuego y Escudo de Fuego Rojo una vez al dÌa, y Agannazar's Scorcher y Flame Arrow dos veces al dÌa.
+50% de resistencia al da√±o cortante, perforante y de proyectiles.
+Puede lanzar Bola de Fuego y Escudo de Fuego Rojo una vez al d√≠a, y Agannazar's Scorcher y Flame Arrow dos veces al d√≠a.
 Regenera 1 PS por ronda.
-Inmune al drenaje de nivel, al sueÒo y a la petrificaciÛn.
+Inmune al drenaje de nivel, al sue√±o y a la petrificaci√≥n.
 
 Peso: 1~
-@18 = ~Esta gema contiene el alma de la pequeÒa criatura parecida al fÈnix que Aerie ha llamado Ammale (P·jaro Amarillo). Si Ammale cae en combate, siempre volver· a esta gema para restaurarse y renacer.
+@18 = ~Esta gema contiene el alma de la peque√±a criatura parecida al f√©nix que Aerie ha llamado Ammale (P√°jaro Amarillo). Si Ammale cae en combate, siempre volver√° a esta gema para restaurarse y renacer.
 
 Peso: 1~
 @19 = ~Gema Misteriosa~
-@20 = ~Una gema misteriosa, caliente al tacto, y palpitante con una extraÒa energÌa.
+@20 = ~Una gema misteriosa, caliente al tacto, y palpitante con una extra√±a energ√≠a.
 
 Peso: 1~
-@21 = ~Esta gema contiene el alma de la pequeÒa criatura parecida al fÈnix que Aerie ha bautizado como Ammale (P·jaro Amarillo). Actualmente descansa en su interior a la espera de ser invocada.
+@21 = ~Esta gema contiene el alma de la peque√±a criatura parecida al f√©nix que Aerie ha bautizado como Ammale (P√°jaro Amarillo). Actualmente descansa en su interior a la espera de ser invocada.
 
-ESTADÕSTICAS:
+ESTAD√çSTICAS:
 
 Puntos de golpe: 48
 Clase de Armadura 3
-Resistencia M·gica: 25%
+Resistencia M√°gica: 25%
 
-Combate: 2 ataques por asalto a 8 THAC0 para 1d2 de daÒo (+1d3 de daÒo de fuego).
+Combate: 2 ataques por asalto a 8 THAC0 para 1d2 de da√±o (+1d3 de da√±o de fuego).
 Habilidades especiales:
 100% de resistencia al fuego.
-60% de resistencia al daÒo cortante, perforante y de proyectiles.
-Puede lanzar Bola de fuego y Escudo de fuego rojo una vez al dÌa, y Agannazar's Scorcher y Flame Arrow dos veces al dÌa.
-Aura de Muerte FlamÌgera, Fuego Solar y Tormenta de Fuego una vez al dÌa.
+60% de resistencia al da√±o cortante, perforante y de proyectiles.
+Puede lanzar Bola de fuego y Escudo de fuego rojo una vez al d√≠a, y Agannazar's Scorcher y Flame Arrow dos veces al d√≠a.
+Aura de Muerte Flam√≠gera, Fuego Solar y Tormenta de Fuego una vez al d√≠a.
 Regenera 1 PS por ronda.
-Inmune a drenaje de nivel, sueÒo y petrificaciÛn.
+Inmune a drenaje de nivel, sue√±o y petrificaci√≥n.
 
 Peso: 1~
 @22 = ~Plumas de Acero~
-@23 = ~Esta cota de malla Èlfica fue encargada por una espadachina que supervisÛ personalmente cada aspecto de su creaciÛn, probando cada nueva faceta para asegurarse de que cumplÌa sus precisos requisitos y altos est·ndares. Iba a llevarla a la batalla contra una horda de orcos, y cuando llegÛ el momento, su meticulosidad se vio recompensada. Aunque las batallas no se ganan con guerreros individuales, muchos orcos cayeron bajo su espada, y la ligereza de la cota y otras mejoras le permitieron apoyar mejor a sus aliados en el campo de batalla. Hay quien dice que, mucho despuÈs de su muerte, una parte del alma de la espadachina permanece en la armadura, transmitiendo al portador una fracciÛn de su propia habilidad y experiencia.
+@23 = ~Esta cota de malla √©lfica fue encargada por una espadachina que supervis√≥ personalmente cada aspecto de su creaci√≥n, probando cada nueva faceta para asegurarse de que cumpl√≠a sus precisos requisitos y altos est√°ndares. Iba a llevarla a la batalla contra una horda de orcos, y cuando lleg√≥ el momento, su meticulosidad se vio recompensada. Aunque las batallas no se ganan con guerreros individuales, muchos orcos cayeron bajo su espada, y la ligereza de la cota y otras mejoras le permitieron apoyar mejor a sus aliados en el campo de batalla. Hay quien dice que, mucho despu√©s de su muerte, una parte del alma de la espadachina permanece en la armadura, transmitiendo al portador una fracci√≥n de su propia habilidad y experiencia.
 
-ESTADÕSTICAS:
+ESTAD√çSTICAS:
 
 Clase de Armadura: 2(0vs. acuchillamiento, 4vs. aplastamiento)
-Resistencia m·gica: 10%.
-Mejora la velocidad de invocaciÛn en un 4
+Resistencia m√°gica: 10%.
+Mejora la velocidad de invocaci√≥n en un 4
 
 Peso: 8~
 @24 = ~Raptair~
@@ -78,20 +85,20 @@ Peso: 8~
 @32 = ~Caballero Verde~
 @33 = ~Caballero Rosa~
 @34 = ~Ammale~
-@35 = ~FÈnix~
+@35 = ~F√©nix~
 @36 = ~Artista~
-//VersiÛn 1.0 Adiciones 
+//Versi√≥n 1.0 Adiciones 
 @37 = ~Laravyl~
-@38 = ~Arco Tuigan Èlfico~
-@39 = ~Este arco es una mezcla de las tradiciones tuigan y Èlfica de tiro con arco. Sus orÌgenes se remontan al esclavo favorito de Laravyl, un guerrero tuigan que se maravillaba en los fosos de esclavos de la Corona de Cobre de Athkata. A cambio de su libertad, ella le sonsacÛ los secretos de su trabajo con el arco. Se desconoce si cumpliÛ su palabra, pero el poderoso arco es muy real en sus manos.
+@38 = ~Arco Tuigan √©lfico~
+@39 = ~Este arco es una mezcla de las tradiciones tuigan y √©lfica de tiro con arco. Sus or√≠genes se remontan al esclavo favorito de Laravyl, un guerrero tuigan que se maravillaba en los fosos de esclavos de la Corona de Cobre de Athkata. A cambio de su libertad, ella le sonsac√≥ los secretos de su trabajo con el arco. Se desconoce si cumpli√≥ su palabra, pero el poderoso arco es muy real en sus manos.
   
-ESTADÕSTICAS:
+ESTAD√çSTICAS:
 
 Habilidades de combate:
 - 3 disparos por asalto
 
 THAC0: +4
-DaÒo: +4 (misil)
+Da√±o: +4 (misil)
 Factor de velocidad: 5
 Tipo de competencia: Arco corto
 Tipo: Arco corto A dos manos
@@ -101,9 +108,9 @@ Requiere
 Peso: 2~
 @40 = ~Flecha de Laravyl~
 @41 = ~Cadena de Laravyl~
-@42 = ~La cadena de Laravyl fue encargada especialmente para un propÛsito singular: batirse en duelo con otros arqueros, en particular con aquellos que pudieran intentar detener sus operaciones esclavistas a distancia. Esta armadura sin duda ayudaba, ya que muy pocos asaltantes eran capaces de rescatar a los esclavos de los que ella era responsable.
+@42 = ~La cadena de Laravyl fue encargada especialmente para un prop√≥sito singular: batirse en duelo con otros arqueros, en particular con aquellos que pudieran intentar detener sus operaciones esclavistas a distancia. Esta armadura sin duda ayudaba, ya que muy pocos asaltantes eran capaces de rescatar a los esclavos de los que ella era responsable.
 
-ESTADÕSTICAS:
+ESTAD√çSTICAS:
 
 Habilidades equipadas:
 - 25% Resistencia a proyectiles
@@ -111,7 +118,7 @@ Habilidades equipadas:
 - Encontrar trampas: -5
 - Robar: -20
 - Movimiento silencioso: -10
-- El lanzamiento de hechizos no est· desactivado
+- El lanzamiento de hechizos no est√° desactivado
 
 Clase de Armadura: 0 (-2 vs. cuchillada, 2 vs. aplastamiento)
 Requiere
@@ -119,13 +126,13 @@ Requiere
 
 Peso: 8~
 @43 = ~El Ninjato del Gladiador~
-@44 = ~El esclavo favorito de Lord Praxis sÛlo era conocido como El Gladiador. Procedente de Kara-tur, el gladiador nunca perdiÛ una batalla y fue su luchador de premio durante muchos aÒos. Viendo un dÌa su oportunidad, volviÛ su espada hacia su amo cuando un dÌa fue a felicitarle en la arena. Al final, su piedad fue su perdiciÛn, ya que Lord Praxis le derrotÛ fingiendo rendirse, sÛlo para apuÒalarle por la espalda y llevarse su espada como trofeo.
+@44 = ~El esclavo favorito de Lord Praxis s√≥lo era conocido como El Gladiador. Procedente de Kara-tur, el gladiador nunca perdi√≥ una batalla y fue su luchador de premio durante muchos a√±os. Viendo un d√≠a su oportunidad, volvi√≥ su espada hacia su amo cuando un d√≠a fue a felicitarle en la arena. Al final, su piedad fue su perdici√≥n, ya que Lord Praxis le derrot√≥ fingiendo rendirse, s√≥lo para apu√±alarle por la espalda y llevarse su espada como trofeo.
 
-ESTADÕSTICAS:
+ESTAD√çSTICAS:
 
-Probabilidad de CrÌtico: +5%
+Probabilidad de Cr√≠tico: +5%
 THAC0: +3
-DaÒo 1d8+3 (cortante)
+Da√±o 1d8+3 (cortante)
 Factor de velocidad: 1
 Tipo de competencia: Cimitarra/Wakizashi/Ninjato
 Tipo: A una mano
@@ -133,10 +140,10 @@ Requiere:
  6 Fuerza
 
 Peso: 2~
-@45 = ~SeÒor Praxis~
+@45 = ~Se√±or Praxis~
 @46 = ~Trent~
 @47 = ~Vara de Paralisis~
-@48 = ~Se rumorea que es una creaciÛn del mago Bigby, esta vara utiliza su gema como catalizador para infligir una poderosa palabra de mando a cualquier objetivo envuelto en su llama blanca, ya sea amigo o enemigo, dej·ndolo inmÛvil durante varias rondas. SÛlo las personas fuertes pueden resistirse a la palabra, y el usuario debe conocer su propia fuerza interior si se atreve a ponerse en el camino de las llamas cuando utiliza la vara. Una vez utilizada, requiere un poco de tiempo para cargarse para otro uso.
+@48 = ~Se rumorea que es una creaci√≥n del mago Bigby, esta vara utiliza su gema como catalizador para infligir una poderosa palabra de mando a cualquier objetivo envuelto en su llama blanca, ya sea amigo o enemigo, dej√°ndolo inm√≥vil durante varias rondas. S√≥lo las personas fuertes pueden resistirse a la palabra, y el usuario debe conocer su propia fuerza interior si se atreve a ponerse en el camino de las llamas cuando utiliza la vara. Una vez utilizada, requiere un poco de tiempo para cargarse para otro uso.
 STATISTICS:
 
 Charge abilities:
@@ -147,18 +154,18 @@ Charge abilities:
 Peso: 5
 ~
 @49 = ~Vara de Plata~
-@50 = ~Esta vara de Plata brilla a la luz del sol y resplandece en la oscuridad. Parece haber un pequeÒo agujero en la varilla donde se podrÌa insertar una gema.~
+@50 = ~Esta vara de Plata brilla a la luz del sol y resplandece en la oscuridad. Parece haber un peque√±o agujero en la varilla donde se podr√≠a insertar una gema.~
 @51 = ~Gema Catalizadora~
 @52 = ~Esta gema brilla a la luz del sol y en la oscuridad. Su forma es bastante peculiar, como si estuviera hecha para encajar dentro de otra cosa.~
 @53 = ~Carta~
 @54 = ~Arben,
-Sigues rechazando mis ofertas, asÌ que dÈjame ofrecerte un ˙ltimo precio: 15.000 de oro por tu Vara. Entiendo que es una reliquia familiar, pero sus habilidades son extremadamente importantes para mi causa.
-Si hay m·s dudas o incumbencias, puedo enviar a Laravyl a reunirse contigo para aliviar cualquier problema que puedas tener.
+Sigues rechazando mis ofertas, as√≠ que d√©jame ofrecerte un √∫ltimo precio: 15.000 de oro por tu Vara. Entiendo que es una reliquia familiar, pero sus habilidades son extremadamente importantes para mi causa.
+Si hay m√°s dudas o incumbencias, puedo enviar a Laravyl a reunirse contigo para aliviar cualquier problema que puedas tener.
 Espero ansiosamente su respuesta.
 
 Lord Praxis~
-@55 = ~”rdenes de Laravyl~
-@56 = ~Capturad a Trent y llevadlo de vuelta al escondite de los esclavos para que pueda ser juzgado delante de Lord Praxis, luego haced que el resto del grupo espere aquÌ en una emboscada a <CHARNAME> y sus amigos. Incluso si de alg˙n modo os arrollan, vendr·n a nosotros de un modo u otro a por su Trento, desesperados por salvarle antes de que Praxis probablemente acabe con su vida.
+@55 = ~√ìrdenes de Laravyl~
+@56 = ~Capturad a Trent y llevadlo de vuelta al escondite de los esclavos para que pueda ser juzgado delante de Lord Praxis, luego haced que el resto del grupo espere aqu√≠ en una emboscada a <CHARNAME> y sus amigos. Incluso si de alg√∫n modo os arrollan, vendr√°n a nosotros de un modo u otro a por su Trento, desesperados por salvarle antes de que Praxis probablemente acabe con su vida.
 
 Laravyl~
 @57 = ~Mercader Arben~
@@ -166,9 +173,9 @@ Laravyl~
 @59 = ~Teniente Slaver~
 @60 = ~Soldado Amniano~
 @61 = ~Ring of the Mystic Theurge~ 
-@62 = ~Los Mystic Theurge son conocidos por su gran necesidad de escudriÒar todo el conocimiento m·gico, sin importar su paradigma. Este anillo captura la esencia de esa filosofÌa, facilitando la retenciÛn de magia arcana y divina para usarla cuando sea necesario.
+@62 = ~Los Mystic Theurge son conocidos por su gran necesidad de escudri√±ar todo el conocimiento m√°gico, sin importar su paradigma. Este anillo captura la esencia de esa filosof√≠a, facilitando la retenci√≥n de magia arcana y divina para usarla cuando sea necesario.
 
-ESTADÕSTICAS:
+ESTAD√çSTICAS:
 
 Habilidades equipadas:
 - Puede memorizar un cuarto y quinto conjuro divino y arcano extra.
@@ -177,59 +184,59 @@ Peso: 0~
 @63 = ~Lente de Portal~
 @64 = ~Una lente de portal se usa para abrir portales para viajar a traves del primo. Pocos saben hacer estas lentes, y a veces tienen efectos secundarios peligrosos, como acabar en un lugar no deseado.
 
-ESTADÕSTICAS:
+ESTAD√çSTICAS:
 
 Peso: 0~
-@65 = ~Rata~ //EspÌa de Escena Cortada
+@65 = ~Rata~ //Esp√≠a de Escena Cortada
 @66 = ~Carta de Laravyl~ 
-@67 = ~Eres un poco demasiado lento para seguirme el ritmo, <CHARNAME>. øEl esclavo sin alas te est· haciendo lento como un perezoso? Sigue intentando jugar a este juego conmigo y perder·s algo m·s que una pequeÒa baratija.
+@67 = ~Eres un poco demasiado lento para seguirme el ritmo, <CHARNAME>. ¬øEl esclavo sin alas te est√° haciendo lento como un perezoso? Sigue intentando jugar a este juego conmigo y perder√°s algo m√°s que una peque√±a baratija.
 
 Laravyl~ 
-@68 = ~Esta gema parece carecer de vida, no arroja luz a su alrededor. Parece vacÌa de magia, pero si es la gema cataylst que buscas, seguramente debe tener alg˙n propÛsito para la vara.~
+@68 = ~Esta gema parece carecer de vida, no arroja luz a su alrededor. Parece vac√≠a de magia, pero si es la gema cataylst que buscas, seguramente debe tener alg√∫n prop√≥sito para la vara.~
 @69 = ~Nota de Laravyl~
-@70 = ~TodavÌa no has aprendido. Estoy *siempre* por delante de ti. Pero este juego se est· volviendo aburrido, y te di una advertencia. Pronto perder·s algo muy querido.
+@70 = ~Todav√≠a no has aprendido. Estoy *siempre* por delante de ti. Pero este juego se est√° volviendo aburrido, y te di una advertencia. Pronto perder√°s algo muy querido.
 Laravyl~
 @71 = ~La gema se desmorona en tu mano, revelando una carta en su interior.~ 
 @72 = ~Insertas la gema en la varilla, y se funde limpiamente, recreando el artefacto.~
-@73 = ~AhÌ est·n. °CÛrtalos!~
+@73 = ~Ah√≠ est√°n. ¬°C√≥rtalos!~
 @74 = ~*Usa la Vara*~
 @75 = ~Argin Olly~
 @76 = ~Guardaespaldas de Olly~
 @10000 = ~Wing Taker~
 @10001 = ~Wing Taker
 
-Nos encontramos con unos esclavistas asesinando a unos cuantos guardias Althkata que, al parecer, no habÌan ayudado a evitar la muerte de Lehtinan. Al ver que nos acerc·bamos, su lÌder, una elfa llamada Laravyl, enviÛ a sus hombres contra nosotros antes de marcharse. Imagino que si seguimos siendo una espina para ellos, puede que volvamos a encontrarnos con ella.~
-@10002 = ~Nos encontramos con unos esclavistas asesinando a unos cuantos guardias Althkata que, al parecer, no habÌan ayudado a evitar la muerte de Lehtinan. Su lÌder, una elfa llamada Laravyl, fue la responsable de derribar a Aerie desde el cielo, y despachÛ a sus hombres contra nosotros antes de marcharse. Imagino que si seguimos siendo una espina para ellos, puede que volvamos a encontrarnos con ella.~
-@10003 = ~Un hombre misterioso nos pidiÛ que ayud·ramos a Hendak a liberar el complejo de esclavos en el Distrito de los Barrios Bajos. Si lo hacemos, contar· con nuestra ayuda para acabar con los cabecillas de la operaciÛn esclavista aquÌ en Althkata. Estar· en la Gr˙a Torcida cuando hayamos terminado.~
-@10004 = ~Un hombre llamado Trent nos ha encargado recuperar una vara artefacto que le permite esclavizar f·cilmente a otros. Un comerciante llamado Arben en el paseo marÌtimo la tiene en su posesiÛn. Si podemos ser lo suficientemente convincentes, podremos quit·rsela. Estar· en la Gr˙a Torcida cuando hayamos terminado.~
-@10005 = ~Trent est· muerto. Sin su ayuda, es poco probable que lleguemos a acabar con la operaciÛn esclavista.~
-@10006 = ~Arben es reacio a trabajar con nosotros sin algunas garantÌas de que realmente estamos aquÌ para ayudar. Nos ha encargado conseguir una lente de portal de uno de los esclavistas de m·s alto rango de Praxis. Una vez que la tengamos, podremos volver a hablar con Èl.~
+Nos encontramos con unos esclavistas asesinando a unos cuantos guardias Althkata que, al parecer, no hab√≠an ayudado a evitar la muerte de Lehtinan. Al ver que nos acerc√°bamos, su l√≠der, una elfa llamada Laravyl, envi√≥ a sus hombres contra nosotros antes de marcharse. Imagino que si seguimos siendo una espina para ellos, puede que volvamos a encontrarnos con ella.~
+@10002 = ~Nos encontramos con unos esclavistas asesinando a unos cuantos guardias Althkata que, al parecer, no hab√≠an ayudado a evitar la muerte de Lehtinan. Su l√≠der, una elfa llamada Laravyl, fue la responsable de derribar a Aerie desde el cielo, y despach√≥ a sus hombres contra nosotros antes de marcharse. Imagino que si seguimos siendo una espina para ellos, puede que volvamos a encontrarnos con ella.~
+@10003 = ~Un hombre misterioso nos pidi√≥ que ayud√°ramos a Hendak a liberar el complejo de esclavos en el Distrito de los Barrios Bajos. Si lo hacemos, contar√° con nuestra ayuda para acabar con los cabecillas de la operaci√≥n esclavista aqu√≠ en Althkata. Estar√° en la Gr√∫a Torcida cuando hayamos terminado.~
+@10004 = ~Un hombre llamado Trent nos ha encargado recuperar una vara artefacto que le permite esclavizar f√°cilmente a otros. Un comerciante llamado Arben en el paseo mar√≠timo la tiene en su posesi√≥n. Si podemos ser lo suficientemente convincentes, podremos quit√°rsela. Estar√° en la Gr√∫a Torcida cuando hayamos terminado.~
+@10005 = ~Trent est√° muerto. Sin su ayuda, es poco probable que lleguemos a acabar con la operaci√≥n esclavista.~
+@10006 = ~Arben es reacio a trabajar con nosotros sin algunas garant√≠as de que realmente estamos aqu√≠ para ayudar. Nos ha encargado conseguir una lente de portal de uno de los esclavistas de m√°s alto rango de Praxis. Una vez que la tengamos, podremos volver a hablar con √©l.~
 @10007 = ~Hemos conseguido hacernos con la lente del portal, aunque no hemos encontrado rastro de Laravyl. Debemos volver a Arben con lo que encontramos.~
-@10008 = ~Fingiendo ser Laravyl, conseguimos intimidar a Arben para que acceda a darnos la Vara. Har· el intercambio en los barrios bajos, en el lado oeste.~
-@10009 = ~El cobarde de Arben involucrÛ a la guardia de la ciudad. Tendremos que matarlos a todos, y luego tomar la vara del cad·ver del comerciante a Trent.~
-@10010 = ~DespuÈs de que le diÈramos a Arben la lente del portal, nos pidiÛ que se reuniera con Èl en el extremo oeste de los barrios bajos lo antes posible, prometiendo darnos la vara antes de escapar de la ciudad.~
-@10011 = ~Arben estaba muerto cuando llegamos a los Tugurios, sin duda obra de Laravyl y sus esclavistas. No tenemos m·s remedio que volver a Trent y entregar la macabra noticia.~
-@10012 = ~°Parece que Laravyl vuelve a ir un paso por delante de nosotros! Justo cuando logramos reunirnos con Arben, Èste fue emboscado y asesinado por Laravyl, que huyÛ con la vara en su poder junto con la lente que le dimos a Arben. No tenemos m·s remedio que volver a Trent y entregar la macabra noticia.~
-@10013 = ~Trent nos trajo m·s informaciÛn sobre la vara. Dice que necesita una gema insertada en ella para funcionar, que cree que est· enterrada en una de las tumbas del lado oeste del Distrito del cementerio. Si no nos damos prisa, puede que no estÈ allÌ cuando lleguemos.~
-@10014 = ~°Nuestra suerte es realmente amarga! La gema era falsa y Laravyl se nos ha vuelto a adelantar. No tenemos m·s remedio que volver a Trent.~
+@10008 = ~Fingiendo ser Laravyl, conseguimos intimidar a Arben para que acceda a darnos la Vara. Har√° el intercambio en los barrios bajos, en el lado oeste.~
+@10009 = ~El cobarde de Arben involucr√≥ a la guardia de la ciudad. Tendremos que matarlos a todos, y luego tomar la vara del cad√°ver del comerciante a Trent.~
+@10010 = ~Despu√©s de que le di√©ramos a Arben la lente del portal, nos pidi√≥ que se reuniera con √©l en el extremo oeste de los barrios bajos lo antes posible, prometiendo darnos la vara antes de escapar de la ciudad.~
+@10011 = ~Arben estaba muerto cuando llegamos a los Tugurios, sin duda obra de Laravyl y sus esclavistas. No tenemos m√°s remedio que volver a Trent y entregar la macabra noticia.~
+@10012 = ~¬°Parece que Laravyl vuelve a ir un paso por delante de nosotros! Justo cuando logramos reunirnos con Arben, √©ste fue emboscado y asesinado por Laravyl, que huy√≥ con la vara en su poder junto con la lente que le dimos a Arben. No tenemos m√°s remedio que volver a Trent y entregar la macabra noticia.~
+@10013 = ~Trent nos trajo m√°s informaci√≥n sobre la vara. Dice que necesita una gema insertada en ella para funcionar, que cree que est√° enterrada en una de las tumbas del lado oeste del Distrito del cementerio. Si no nos damos prisa, puede que no est√© all√≠ cuando lleguemos.~
+@10014 = ~¬°Nuestra suerte es realmente amarga! La gema era falsa y Laravyl se nos ha vuelto a adelantar. No tenemos m√°s remedio que volver a Trent.~
 @10015 = ~Nos las arreglamos para conseguir la gema antes de que los esclavistas pudieran poner sus manos en ella. Debemos volver a Trent.~
-@10016 = ~°Los esclavistas se han llevado a Trent! Es sÛlo cuestiÛn de tiempo antes de que lo maten o algo peor. Tenemos que encontrar donde se lo llevaron.~
-@10017 = ~Trent se ha ido, llevado para ser ejecutado por el SeÒor Praxis en el complejo de esclavos. Esto no es m·s que otro juego de Laravyl, para hacernos llegar a Praxis justo donde nos quiere. Pero si nos retrasamos, es la vida de Trent la que est· en juego.~
-@10018 = ~Trent est· encantado de que el SeÒor Praxis haya muerto, y aunque teme que Laravyl intente vengarse, hemos asestado un duro golpe al liderazgo y la estructura del cÌrculo de esclavitud de Althkata. Nos hizo una ˙ltima peticiÛn para asegurar la vara y mantenerla a salvo.~ 
-@10019 = ~Aunque Laravyl escapÛ, el SeÒor Praxis ha muerto, asestando un duro golpe a la esclavitud de Althkata. Una pena que Trent no estÈ vivo para celebrarlo, aunque al menos su muerte no fue en vano.~
-@10020 = ~Trent est· encantado de que el SeÒor Praxis haya muerto, y aunque teme que Laravyl intente vengarse, hemos asestado un duro golpe al liderazgo y a la estructura del anillo de esclavitud de Althkata. A peticiÛn nuestra, nos dejÛ quedarnos con el artefacto de la vara, para nuestro propio uso.~
-@10021 = ~Trent est· encantado de que el SeÒor Praxis haya muerto, y aunque teme que Laravyl intente vengarse, hemos asestado un duro golpe al liderazgo y a la estructura del anillo de esclavitud de Althkata. TomÛ el artefacto de la vara y jurÛ mantenerlo lejos de cualquier mano vil.~
-@10022 = ~Arben est· muerto. Dondequiera que estÈ la varilla del artefacto ahora, nunca lo sabremos.~
-@10023 = ~Le hemos dado la vara a Trent, que ahora nos pide que recuperemos una gema que hay que insertar en ella para que la vara funcione. Cree que est· enterrada en una de las tumbas del lado oeste del Distrito del Cementerio. Si no nos damos prisa, puede que no estÈ allÌ cuando lleguemos.~
-@10024 = ~Hemos recuperado la gema y se fusionÛ con la varilla. PodrÌamos usar esto contra Praxis. Debemos volver a Trent de inmediato.~
+@10016 = ~¬°Los esclavistas se han llevado a Trent! Es s√≥lo cuesti√≥n de tiempo antes de que lo maten o algo peor. Tenemos que encontrar donde se lo llevaron.~
+@10017 = ~Trent se ha ido, llevado para ser ejecutado por el Se√±or Praxis en el complejo de esclavos. Esto no es m√°s que otro juego de Laravyl, para hacernos llegar a Praxis justo donde nos quiere. Pero si nos retrasamos, es la vida de Trent la que est√° en juego.~
+@10018 = ~Trent est√° encantado de que el Se√±or Praxis haya muerto, y aunque teme que Laravyl intente vengarse, hemos asestado un duro golpe al liderazgo y la estructura del c√≠rculo de esclavitud de Althkata. Nos hizo una √∫ltima petici√≥n para asegurar la vara y mantenerla a salvo.~ 
+@10019 = ~Aunque Laravyl escap√≥, el Se√±or Praxis ha muerto, asestando un duro golpe a la esclavitud de Althkata. Una pena que Trent no est√© vivo para celebrarlo, aunque al menos su muerte no fue en vano.~
+@10020 = ~Trent est√° encantado de que el Se√±or Praxis haya muerto, y aunque teme que Laravyl intente vengarse, hemos asestado un duro golpe al liderazgo y a la estructura del anillo de esclavitud de Althkata. A petici√≥n nuestra, nos dej√≥ quedarnos con el artefacto de la vara, para nuestro propio uso.~
+@10021 = ~Trent est√° encantado de que el Se√±or Praxis haya muerto, y aunque teme que Laravyl intente vengarse, hemos asestado un duro golpe al liderazgo y a la estructura del anillo de esclavitud de Althkata. Tom√≥ el artefacto de la vara y jur√≥ mantenerlo lejos de cualquier mano vil.~
+@10022 = ~Arben est√° muerto. Dondequiera que est√© la varilla del artefacto ahora, nunca lo sabremos.~
+@10023 = ~Le hemos dado la vara a Trent, que ahora nos pide que recuperemos una gema que hay que insertar en ella para que la vara funcione. Cree que est√° enterrada en una de las tumbas del lado oeste del Distrito del Cementerio. Si no nos damos prisa, puede que no est√© all√≠ cuando lleguemos.~
+@10024 = ~Hemos recuperado la gema y se fusion√≥ con la varilla. Podr√≠amos usar esto contra Praxis. Debemos volver a Trent de inmediato.~
 @20000 = ~Vengador de alas~
-@20001 = ~Por ˙ltimo, nos hemos topado por ˙ltima vez con la esclavista Laravyl, la elfa que habÌa derribado a Aerie desde el cielo. La derribamos a ella y a todo su grupo, asegurando justicia para todos aquellos a los que habÌa hecho el mal.~
+@20001 = ~Por √∫ltimo, nos hemos topado por √∫ltima vez con la esclavista Laravyl, la elfa que hab√≠a derribado a Aerie desde el cielo. La derribamos a ella y a todo su grupo, asegurando justicia para todos aquellos a los que hab√≠a hecho el mal.~
 @30000 = ~Raptair~ 
 @30001 = ~Salvamos a Raptair de los esclavistas. Sorprendentemente por gratitud, estaba dispuesto a encontrar a los padres de Aerie, y promete volver a Aerie cuando tenga noticias.~
-@30002 = ~Salvamos a Raptair de los esclavistas. Apenas estaba agradecido, aunque por haber tratado con Èl antes, no deberÌa haber esperado otra cosa.~
-@30003 = ~Raptair por fin nos encontrÛ, pero las noticias que pudiera tener nunca se sabr·n. Fue asesinado por Laravyl antes de que pudiera decir una palabra.~
+@30002 = ~Salvamos a Raptair de los esclavistas. Apenas estaba agradecido, aunque por haber tratado con √©l antes, no deber√≠a haber esperado otra cosa.~
+@30003 = ~Raptair por fin nos encontr√≥, pero las noticias que pudiera tener nunca se sabr√°n. Fue asesinado por Laravyl antes de que pudiera decir una palabra.~
 @40000 = ~Amor para Bubu~
-@40001 = ~Por alguna descabellada razÛn he accedido a buscar otro h·mster espacial en Amn preguntando a los comerciantes. No habr· nadie que venda semejante criatura, øverdad?~
-@40002 = ~Tras preguntar a varios mercaderes, nos sugirieron hablar con un individuo llamado Argin Olly. La ˙ltima vez que oyeron que estaban por las Colinas de Umar, probablemente en la posada.~
-@40003 = ~Argin Olly no sÛlo afirmÛ tener un h·mster, y no sÛlo un h·mster hembra, sino un h·mster miniatura-gigante-espacial hembra. Aunque apenas me lo creo, dice que la traer· a las afueras de la CabaÒa del Guardabosques en un dÌa si estamos interesados en que se conozcan con Bubu.~
-@40004 = ~Resultaron ser unos malvados contrabandistas que querÌan llevarse a Bubu y enviarlo a un ring de lucha de h·msters. Aunque nunca se encontrÛ a una posbile pareja, al menos otras vÌctimas h·mster se salvan de este gnomo loco.~
+@40001 = ~Por alguna descabellada raz√≥n he accedido a buscar otro h√°mster espacial en Amn preguntando a los comerciantes. No habr√° nadie que venda semejante criatura, ¬øverdad?~
+@40002 = ~Tras preguntar a varios mercaderes, nos sugirieron hablar con un individuo llamado Argin Olly. La √∫ltima vez que oyeron que estaban por las Colinas de Umar, probablemente en la posada.~
+@40003 = ~Argin Olly no s√≥lo afirm√≥ tener un h√°mster, y no s√≥lo un h√°mster hembra, sino un h√°mster miniatura-gigante-espacial hembra. Aunque apenas me lo creo, dice que la traer√° a las afueras de la Caba√±a del Guardabosques en un d√≠a si estamos interesados en que se conozcan con Bubu.~
+@40004 = ~Resultaron ser unos malvados contrabandistas que quer√≠an llevarse a Bubu y enviarlo a un ring de lucha de h√°msters. Aunque nunca se encontr√≥ a una posbile pareja, al menos otras v√≠ctimas h√°mster se salvan de este gnomo loco.~

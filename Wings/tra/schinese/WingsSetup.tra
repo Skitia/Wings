@@ -1,3 +1,10 @@
+// components
+@1000 = ~Wings for BG2:EE~
+@1001 = ~Restore missing banters?~
+@1002 = ~Remove conflict with Hexxat?~
+
+// setup
+
 @0    = ~翅膀~
 @1    = ~一对翅膀。~
 @2    = ~讽刺之锤~
